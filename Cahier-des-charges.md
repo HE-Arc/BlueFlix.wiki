@@ -1,9 +1,9 @@
 # Objectifs
 ## Principal
-- Créer un site web qui permettra à un utilisateur de gérer des listes de films et de séries.
-- Les listes principales seront : favoris, vu et à voir.
-- Utiliser un API (tmdb) pour alimenter le site.
+- Afficher des films/séries
 - Une base de données pour les utilisateurs.
+- Système de listes : favoris, vu et à voir.
+- Utiliser un API (tmdb) pour alimenter le site.
 - Un système de rating.
 
 ## Secondaire
