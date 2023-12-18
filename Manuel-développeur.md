@@ -67,6 +67,7 @@ Lien de l'API : [https://api.themoviedb.org/3/search/tv?query={query}&language={
 Méthode : getDiscoverFilms()
 
 Objectif : Obtenir une liste de films à découvrir.
+
 Retour :
 - array|null : Tableau de modèles Film ou null s'il n'y a pas de résultats.
 
@@ -75,6 +76,7 @@ Lien de l'API : [https://api.themoviedb.org/3/discover/movie?language={api_langu
 ## Découvrir des Séries TV
 
 Méthode : getDiscoverSeries()
+
 Objectif : Obtenir une liste de séries TV à découvrir.
 
 Retour :
