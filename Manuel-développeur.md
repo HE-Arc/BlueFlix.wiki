@@ -23,6 +23,7 @@ Paramètres :
 - $id (entier) : ID de la série.
 Retour :
 - \App\Models\Serie|null : Instance du modèle Serie ou null si non trouvé.
+
 Lien de l'API : [https://api.themoviedb.org/3/tv/{id}?language={api_language}](https://api.themoviedb.org/3/tv/%7Bid%7D?language=%7Bapi_language%7D)
 
 ## Recherche de Films
@@ -34,6 +35,7 @@ Paramètres :
 - $page (entier, optionnel) : Numéro de page (par défaut 1).
 Retour :
 - array|null : Tableau de modèles Film ou null s'il n'y a pas de résultats.
+
 Lien de l'API : [https://api.themoviedb.org/3/search/movie?query={query}&language={api_language}&page={page}](https://api.themoviedb.org/3/search/movie?query=%7Bquery%7D&language=%7Bapi_language%7D&page=%7Bpage%7D)
 
 ## Recherche de Séries TV
@@ -45,6 +47,7 @@ Paramètres :
 - $page (entier, optionnel) : Numéro de page (par défaut 1).
 Retour :
 - array|null : Tableau de modèles Serie ou null s'il n'y a pas de résultats.
+
 Lien de l'API : [https://api.themoviedb.org/3/search/tv?query={query}&language={api_language}&page={page}](https://api.themoviedb.org/3/search/tv?query=%7Bquery%7D&language=%7Bapi_language%7D&page=%7Bpage%7D)
 
 ## Découvrir des Films
@@ -53,6 +56,7 @@ Méthode : getDiscoverFilms()
 Objectif : Obtenir une liste de films à découvrir.
 Retour :
 - array|null : Tableau de modèles Film ou null s'il n'y a pas de résultats.
+
 Lien de l'API : [https://api.themoviedb.org/3/discover/movie?language={api_language}](https://api.themoviedb.org/3/discover/movie?language=%7Bapi_language%7D)
 
 ## Découvrir des Séries TV
@@ -61,5 +65,6 @@ Méthode : getDiscoverSeries()
 Objectif : Obtenir une liste de séries TV à découvrir.
 Retour :
 - array|null : Tableau de modèles Serie ou null s'il n'y a pas de résultats.
+
 Lien de l'API : [https://api.themoviedb.org/3/discover/tv?language={api_language}](https://api.themoviedb.org/3/discover/tv?language=%7Bapi_language%7D)
 
