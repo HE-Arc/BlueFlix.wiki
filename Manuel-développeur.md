@@ -7,9 +7,12 @@ L'application intègre une API externe pour récupérer des informations sur les
 ## Détails de film
 
 Méthode : getFilmDetails($id)
+
 Objectif : Récupérer les détails d'un film spécifique.
+
 Paramètres :
 - $id (entier) : ID du film.
+
 Retour :
 - \App\Models\Film|null : Instance du modèle Film ou null si non trouvé.
 
