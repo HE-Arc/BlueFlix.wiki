@@ -12,6 +12,7 @@ Paramètres :
 - $id (entier) : ID du film.
 Retour :
 - \App\Models\Film|null : Instance du modèle Film ou null si non trouvé.
+
 Lien de l'API : [https://api.themoviedb.org/3/movie/{id}?language={api_language}](https://api.themoviedb.org/3/movie/%7Bid%7Dlanguage=%7Bapi_language%7D)
 
 ## Détails de Série TV
