@@ -86,9 +86,6 @@ Lien de l'API : [https://api.themoviedb.org/3/discover/tv?language={api_language
 
 # Routes
 
-1\. Accueil<a name="accueil"></a>
----------------------------------
-
 Table des matières
 ------------------
 
@@ -96,10 +93,11 @@ Table des matières
 2.  [Listes](#listes)
 3.  [Utilisateurs](#utilisateurs)
 4.  [Authentification](#authentification)
-5.  [Profil](#profil)
-6.  [Recherche](#recherche)
-7.  [Films](#films)
-8.  [Séries](#series)
+5.  [Films](#films)
+6.  [Séries](#series))
+
+1\. Accueil<a name="accueil"></a>
+---------------------------------
 
 ### 1.1 Page d'accueil
 
