@@ -1,6 +1,6 @@
 # Base de données
 
-![Untitled](https://github.com/HE-Arc/BlueFlix/assets/117176731/adbd8531-2d8a-4cfa-8264-cfa10e7d4fd0)
+![Blueflix](https://github.com/HE-Arc/BlueFlix/assets/117176731/0af8e1b3-482b-4c13-b465-d7e978772253)
 
 # API
 
